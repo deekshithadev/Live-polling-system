@@ -1,0 +1,20 @@
+{
+  "name": "polling-system",
+  "version": "1.0.0",
+  "description": "A full-stack real-time polling application built with React frontend and Express.js backend using Socket.io for live communication. This system allows teachers to create polls and students to participate in real-time with live results.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deekshithadev/Live-polling-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/deekshithadev/Live-polling-system/issues"
+  },
+  "homepage": "https://github.com/deekshithadev/Live-polling-system#readme"
+}
